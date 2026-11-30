@@ -5,7 +5,7 @@
  * IMPORTANTE: cada vez que cambies cualquier archivo del juego, sube el número
  * de VERSION (cajero-v1 → cajero-v2 …). Así los celulares descargan la versión nueva.
  */
-const VERSION = 'cajero-v2';
+const VERSION = 'cajero-v3-1d7979463d';
 
 // Rutas relativas a este archivo: funcionan en https://USUARIO.github.io/cajero-operaciones-basicas/
 const ARCHIVOS = [
@@ -19,6 +19,8 @@ const ARCHIVOS = [
   './js/interfaz.js',
   './js/registro.js',
   './js/pwa.js',
+  './js/voz-accesible.js',
+  './js/voz-cajero.js',
   './manifest.webmanifest',
   './icons/192.png',
   './icons/512.png',
