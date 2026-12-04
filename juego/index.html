@@ -15,6 +15,9 @@
   <link rel="stylesheet" href="../css/estilos.css">
   <script type="module" src="../js/pwa.js"></script>
   <script type="module" src="../js/interfaz.js"></script>
+  <!-- Jugar con la voz: motor común Voz Accesible + órdenes del juego -->
+  <script src="../js/voz-accesible.js" defer></script>
+  <script src="../js/voz-cajero.js" defer></script>
 </head>
 <body>
   <header class="barra">
@@ -28,6 +31,7 @@
     <!-- ============ Configurar partida ============ -->
     <section id="pantalla-inicio" aria-labelledby="titulo-inicio">
       <h2 id="titulo-inicio">¿A qué vamos a jugar?</h2>
+      <p class="pista-voz">🎤 También puedes jugar con la voz: toca el micrófono (abajo a la derecha) y di «tira los dados», «salieron siete», «canjea» o «paga». Di «ayuda» para ver todo. Necesita internet.</p>
 
       <div class="tarjeta" id="aviso-continuar" hidden>
         <p><strong>Tienes una partida sin terminar.</strong></p>

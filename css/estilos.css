@@ -202,3 +202,6 @@ footer.creditos p { margin: 4px 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Jugar con la voz: aviso en la pantalla de inicio (legible, no gris) */
+.pista-voz { color: var(--tinta); font-size: 1.05rem; font-weight: 600; margin: 6px 0 12px; line-height: 1.45; }
