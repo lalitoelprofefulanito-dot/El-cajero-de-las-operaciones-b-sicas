@@ -66,7 +66,7 @@ tests/logica.test.js  pruebas de la lógica (casos 99+3, 100−4, 100−12, pago
 ## Créditos
 
 - **Estrategia didáctica original:** SEP / RILEC (1991). *Juega y Aprende. Propuesta para divertirse y trabajar en el aula: El cajero de 1 a 6*.
-- **Diseño y desarrollo:** Prof. Eduardo Kantún Martínez.
+- **Diseño y desarrollo:** lalitoelprofefulanito.
 
 La propuesta original de SEP/RILEC conserva sus derechos: aquí se cita como fuente y no se reproduce su texto.
 
